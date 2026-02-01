@@ -96,8 +96,7 @@ Detailed architecture and component design are available in `design.md`.
 ## Team
 **Krishna Chetan Paidimarri**  
 Student | ICT | SASTRA Deemed University  
-
-- **Aravint**  
+**Aravint**  
   Student | ICT | SASTRA Deemed University 
 
 ---
